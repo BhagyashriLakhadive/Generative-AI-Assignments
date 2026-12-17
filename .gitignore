@@ -1,5 +1,7 @@
 __pycache__/
 *.pyc
-oopsClass/
 .venv/
 venv/
+.env
+notes_practice.txt
+exclusive_practice.txt
