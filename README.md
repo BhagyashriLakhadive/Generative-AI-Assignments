@@ -1,4 +1,4 @@
-# Generative AI Assignments
+# GenAI Assignments
 
 This repository contains course learning materials, assignments and practical experiments from my Generative AI learning journey.
 
