@@ -44,7 +44,7 @@ with open("notes.txt", "a+", encoding="utf-8") as file:
 
     print("6. Append and read mode (a+):")
     print(file.read())
-
+# Exclusive creation
 try:
     with open("exclusive_practice.txt", "x", encoding="utf-8") as file:
         file.write("This file was created using x mode.\n")
